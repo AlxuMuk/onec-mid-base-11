@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49185be3-1318-4fb3-a1cf-83d257dbe7d5">
+  <producedTypes>
+    <objectType typeId="6d646737-cf59-4eb7-b6a3-4fd7588b37e4" valueTypeId="ea754e71-8a62-4aa8-9366-d7b9fe316f2f"/>
+    <refType typeId="2adad6e8-e0b0-4a17-b4a3-e20620595393" valueTypeId="2fe4f5de-ed82-40b5-b80d-85a80ee2a8d6"/>
+    <selectionType typeId="4e9f2bf8-40e0-4616-8a1a-89b3ad585717" valueTypeId="a51b3ea7-4972-474c-80b3-62350aff7ad6"/>
+    <listType typeId="fb5e0e3d-977f-4016-b143-e9285b66d464" valueTypeId="02e5eb39-f50b-4657-b1ce-0e05cba7cf5d"/>
+    <managerType typeId="782cdd81-71e5-42cc-a30c-2de1e6d75cc1" valueTypeId="a48ab1d5-a5c1-4a28-8d6a-6b23950c40ec"/>
+  </producedTypes>
+  <name>Расш1_Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Расш1_Должности.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Расш1_Должности.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должность</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
